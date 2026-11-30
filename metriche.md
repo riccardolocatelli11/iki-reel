@@ -7,3 +7,4 @@ Una riga per reel, misurata con `INSTAGRAM_GET_IG_MEDIA_INSIGHTS` almeno 7 giorn
 | 29 | 16/11/2026 | Allenamento | SFORZO | 1404 | 1257 | 36.6 | 9.4 | 5 | 4 | 2 | 4.0 |
 | 30 | 18/11/2026 | Allenamento | MASSIMALE | 1412 | 1251 | 33.6 | 10.6 | 2 | 2 | 0 | 1.6 |
 | 31 | 20/11/2026 | Allenamento | RISCALDAMENTO | 1297 | 1168 | 38.8 | 22.3 | 2 | 2 | 0 | 1.7 |
+| 32 | 23/11/2026 | Mestiere | QUESTIONARIO | 259 | 215 | 52.4 | 6.6 | 0 | 2 | 0 | 0.0 |
