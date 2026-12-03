@@ -1,0 +1,192 @@
+{
+ "title": "Promo iki 02 Schede",
+ "intro": "symbol",
+ "mirror": true,
+ "seed": 23,
+ "hook": {
+  "strike": true,
+  "lines": [
+   [
+    "Schede",
+    "su WhatsApp."
+   ],
+   [
+    "Esercizi",
+    "spiegati a voce."
+   ],
+   [
+    "Carichi",
+    "dimenticati."
+   ]
+  ],
+  "end": [
+   "Da oggi si allenano",
+   "con iki."
+  ]
+ },
+ "crops": {
+  "sc_esercizi": [
+   "schede",
+   20,
+   715,
+   800,
+   1005
+  ],
+  "sc_giorno": [
+   "schede",
+   20,
+   160,
+   800,
+   345
+  ],
+  "al_nota": [
+   "cliente-allena",
+   30,
+   1005,
+   800,
+   1215
+  ],
+  "al_ultima": [
+   "cliente-allena",
+   30,
+   1225,
+   800,
+   1310
+  ],
+  "pr_mese": [
+   "cliente-progressi",
+   20,
+   490,
+   800,
+   645
+  ],
+  "pr_muscolo": [
+   "cliente-progressi",
+   20,
+   1110,
+   800,
+   1520
+  ]
+ },
+ "scenes": [
+  {
+   "screen": "schede",
+   "eb": "Schede",
+   "t1": "La scheda",
+   "t2": "come la scrivi tu.",
+   "sub": "Giorni, esercizi, serie, ripetizioni, carico, RPE e recupero: tutto al suo posto.",
+   "cards": [
+    {
+     "type": "img",
+     "src": "sc_giorno",
+     "w": 600
+    },
+    {
+     "type": "img",
+     "src": "sc_esercizi",
+     "w": 600
+    },
+    {
+     "type": "chips",
+     "ck": "Per ogni esercizio",
+     "chips": [
+      "Serie",
+      "Reps",
+      "Carico",
+      "RPE",
+      "Recupero"
+     ],
+     "w": 480
+    }
+   ]
+  },
+  {
+   "screen": "schede",
+   "eb": "Progressione",
+   "t1": "Settimana",
+   "t2": "per settimana.",
+   "sub": "Con la progressione accesa cambi un esercizio solo in una settimana: le altre restano com'erano.",
+   "cards": [
+    {
+     "type": "txt",
+     "ic": "trend",
+     "ck": "Progressione",
+     "cv": "Per settimana",
+     "cs": "serie, reps e carichi",
+     "w": 540
+    },
+    {
+     "type": "txt",
+     "ic": "star",
+     "ck": "Cambio esercizio",
+     "cv": "Solo in Sett 3",
+     "cs": "le altre settimane restano uguali",
+     "w": 540
+    },
+    {
+     "type": "txt",
+     "ic": "check",
+     "ck": "Il cliente vede",
+     "cv": "Solo questa settimana",
+     "cs": "e lo storico resta giusto",
+     "w": 540
+    }
+   ]
+  },
+  {
+   "screen": "cliente-allena",
+   "eb": "Lato cliente",
+   "t1": "Si allena",
+   "t2": "con la tua guida.",
+   "sub": "Il video dell'esercizio, la tua nota, l'ultima volta e il timer di recupero.",
+   "cards": [
+    {
+     "type": "vid",
+     "src": "panca-piana",
+     "w": 560
+    },
+    {
+     "type": "img",
+     "src": "al_nota",
+     "w": 600
+    },
+    {
+     "type": "img",
+     "src": "al_ultima",
+     "w": 600
+    }
+   ]
+  },
+  {
+   "screen": "cliente-progressi",
+   "eb": "Progressi",
+   "t1": "Ogni allenamento",
+   "t2": "resta segnato.",
+   "sub": "Allenamenti, muscoli e carichi: e quando supera il suo massimo, lo vede subito.",
+   "cards": [
+    {
+     "type": "img",
+     "src": "pr_mese",
+     "w": 560
+    },
+    {
+     "type": "img",
+     "src": "pr_muscolo",
+     "w": 560
+    },
+    {
+     "type": "txt",
+     "ic": "flame",
+     "ck": "Mentre si allena",
+     "cv": "Nuovo record!",
+     "cs": "appena supera il suo massimo",
+     "w": 500
+    }
+   ]
+  }
+ ],
+ "caption": "Schede su WhatsApp, esercizi spiegati a voce, carichi dimenticati. ❌\n\nCon iki scrivi la scheda come vuoi tu: giorni, esercizi, serie, ripetizioni, carico, RPE e recupero. Con la progressione la imposti settimana per settimana, e ora puoi cambiare un esercizio solo in una settimana. Il cliente si allena con il video dell'esercizio, la tua nota, l'ultima volta e il timer di recupero, e ogni allenamento resta segnato nei suoi progressi.\n\nConcentrati su ciò che conta.\n\n👉 Prova gratuita su iki-app.com/personaltrainer (link in bio)\n\niki · L'app del personal trainer\n\n#personaltrainer #personaltraineritalia #coaching #allenamento #ikiapp",
+ "omini": {
+  "clX": 330
+ }
+}

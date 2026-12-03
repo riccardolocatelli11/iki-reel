@@ -6,3 +6,4 @@ Formato «Il tuo lavoro è allenare. Al resto ci pensa iki.»: telefono 3D con l
 |---|---|---|---|---|
 | 00 | 14/10/2026 | Lancio: clienti, schede, pagamenti, lato cliente | (disegnate a mano, non dal modello) | pubblicato a mano |
 | 01 | 19/11/2026 | Pagamenti: rate sotto controllo, «Richiedi», pagamenti in app, rata pagata da sola | pagamenti, pagamenti-app, statistiche | https://www.instagram.com/reel/Df7Hm3BApvr/ |
+| 02 | 03/12/2026 | Schede e allenamento del cliente: scheda come la scrivi tu, progressione con cambio esercizio solo in una settimana, video/nota/ultima volta, progressi e record | schede, cliente-allena, cliente-progressi | https://www.instagram.com/reel/DgfK7YkIpoS/ |
