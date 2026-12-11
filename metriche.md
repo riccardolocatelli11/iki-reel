@@ -12,3 +12,4 @@ Una riga per reel, misurata con `INSTAGRAM_GET_IG_MEDIA_INSIGHTS` almeno 7 giorn
 | 34 | 27/11/2026 | Mestiere | DISDETTA | 1683 | 1442 | 40.0 | 11.5 | 1 | 1 | 0 | 0.7 |
 | 35 | 30/11/2026 | Allenamento | — (invia) | 1277 | 1143 | 45.1 | 11.1 | 3 | 4 | 0 | 2.6 |
 | 36 | 02/12/2026 | Mestiere | RATA | 645 | 535 | 49.4 | 9.9 | 1 | 2 | 0 | 1.9 |
+| 37 | 04/12/2026 | Allenamento | — (invia) | 298 | 231 | 63.4 | 7.4 | 0 | 1 | 0 | 0.0 |

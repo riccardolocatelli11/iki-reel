@@ -56,7 +56,7 @@ Serve `ffmpeg`.
    git remote add origin https://github.com/riccardolocatelli11/iki-reel && git push -f origin video
    ```
    Indirizzi: `https://raw.githubusercontent.com/riccardolocatelli11/iki-reel/video/rNN.mp4` e, per la copertina, `.../video/rNN.jpg`
-10. **Pubblicazione.** Composio, account `ikiapp` (prima `instagram_orthis-postil`; passarlo nel campo `account`), `ig_user_id 29071061522583210`:
+10. **Pubblicazione.** Composio, account `ikiapp-nuovo` (`instagram_canaba-coking`, ricollegato l'11/12/2026: il token di `instagram_orthis-postil` è scaduto; passarlo nel campo `account`), `ig_user_id 29071061522583210`:
     `INSTAGRAM_POST_IG_USER_MEDIA` (`video_url`, `cover_url` = l'indirizzo di `rNN.jpg`, `media_type: REELS`, `caption`, `share_to_feed: true`), poi attendi `FINISHED` con `INSTAGRAM_GET_POST_STATUS` (servono circa 4 minuti: riprova ogni 30-40 secondi, fino a 8 minuti), poi `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH`. Prendi il permalink con `INSTAGRAM_GET_IG_MEDIA`.
 11. **Chiusura.** Aggiungi una riga a `storico.md` (con l'Area), fai commit di `rNN.py`, `audio_in/NN.*`, `storico.md`, `metriche.md` e dell'eventuale `dm/PAROLA.md` su `main`.
 
