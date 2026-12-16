@@ -2,7 +2,7 @@
 
 Reel automatici di **@ikiapp.it** (iki, l'app del personal trainer — iki-app.com). Qui stanno il motore degli omini, gli script dei reel, lo storico dei temi e i video pubblicati.
 
-Pubblicazione: **lunedì, mercoledì, venerdì** (reel con gli omini), **martedì** (carosello, vedi sotto) e **un giovedì ogni due settimane** (promo, vedi sotto). Tutto viene fatto da Claude in un'attività programmata; Riccardo non approva i singoli reel.
+Pubblicazione: **lunedì, mercoledì, venerdì** (reel con gli omini; il lunedì è sempre il **reel PT**, vedi sotto), **martedì** (carosello, vedi sotto) e **un giovedì ogni due settimane** (promo, vedi sotto). Tutto viene fatto da Claude in un'attività programmata; Riccardo non approva i singoli reel.
 
 ## Cartelle
 
@@ -31,9 +31,11 @@ Serve `ffmpeg`.
 
 0. **Misure dei reel passati.** Prima di tutto aggiorna `metriche.md` (vedi la sezione «Metriche» sotto) per i reel pubblicati da almeno 7 giorni che non ci sono ancora. Leggila: i temi e le CTA che portano più **invii** (shares) e follower vanno ripetuti, quelli con skip alto evitati.
 1. **Tema.** Leggi `storico.md` e scegli un tema nuovo. Formato che rende di più: un mito o un errore tecnico dell'allenamento o della gestione dei clienti, smentito, con una regola pratica che il PT può usare domani. Dai numeri del profilo (vedi «Cosa dicono i numeri» sotto): meglio i temi **tecnici di programmazione** con una regola **concreta e riutilizzabile, possibilmente con un numero** (quando aumentare il carico, quante serie, quanto recupero, quante ripetizioni in riserva): sono quelli che vengono salvati e condivisi. Evita i temi emotivi o generici (bilancia, specchio, motivazione) e i reel che parlano dell'app fin dall'inizio: l'app arriva solo nella frase su iki.
-   **Due aree, alternate.** I temi di solo allenamento attirano anche chi va in palestra e non fa il PT (il 98% della copertura è di non follower, ma non diventano follower). Quindi alterna, guardando la colonna «Area» dell'ultima riga di `storico.md`:
-   - **Mestiere** (se l'ultimo era Allenamento): un errore nella gestione dei clienti o del lavoro da PT, sempre come mito smentito con una regola pratica. Esempi: disdette all'ultimo minuto, clienti che spariscono dopo un mese, prezzi e pacchetti, rate e solleciti, primo colloquio, messaggi a tutte le ore, check settimanali, rinnovi. Sono i temi che un PT **manda a un collega**, e li guarda solo chi fa il PT (i due di prova, «Rispondi ai clienti alle 23?» e «Al cliente nuovo mandi la scheda il giorno dopo?», sono tra i primi 6 per copertura).
-   - **Allenamento** (se l'ultimo era Mestiere): programmazione tecnica con una regola numerica, detta dal punto di vista del PT che la applica ai clienti («Il tuo cliente…»), non del palestrato.
+   **L'area dipende dal giorno** (regola del 16/12/2026, voluta da Riccardo). I temi di solo allenamento attirano soprattutto chi va in palestra e non fa il PT: il 98% della copertura è di non follower e la sponsorizzata su un pubblico «fitness» (29/11-1/12) ha portato 459 visite al sito e **1 solo PT iscritto**. Quindi:
+   - **Lunedì → Area «PT»** (il reel della settimana per i personal trainer, quello da sponsorizzare): vedi la sezione «Reel PT del lunedì» qui sotto.
+   - **Mercoledì → Allenamento**: programmazione tecnica con una regola numerica, detta dal punto di vista del PT che la applica ai clienti («Il tuo cliente…»), non del palestrato.
+   - **Venerdì → Mestiere**: un errore nella gestione dei clienti o del lavoro da PT, sempre come mito smentito con una regola pratica. Esempi: disdette all'ultimo minuto, clienti che spariscono dopo un mese, prezzi e pacchetti, rate e solleciti, primo colloquio, messaggi a tutte le ore, check settimanali, rinnovi. Sono i temi che un PT **manda a un collega**, e li guarda solo chi fa il PT.
+   Se un reel salta (errore, festività), il reel successivo segue comunque il suo giorno: non si recupera l'area persa.
 2. **Fedeltà all'app.** Clona `riccardolocatelli11/gestionale-pt` (è sempre in aggiornamento) e cerca nel codice (`src/`) la funzione di iki da mostrare. Cita solo ciò che trovi nel codice; la schermata disegnata deve avere etichette e struttura reali. Se non trovi una funzione adatta, cambia tema.
 3. **Testo.** 7-9 frasi, 380-480 caratteri, 25-35 secondi. Struttura:
    - frase 1: domanda tecnica (è anche il gancio rosso `HOOK`, tutto maiuscolo, 2 righe);
@@ -59,6 +61,28 @@ Serve `ffmpeg`.
 10. **Pubblicazione.** Composio, account `ikiapp-nuovo` (`instagram_canaba-coking`, ricollegato l'11/12/2026: il token di `instagram_orthis-postil` è scaduto; passarlo nel campo `account`), `ig_user_id 29071061522583210`:
     **Etichetta IA sempre attiva sui reel con la voce** (richiesta di Riccardo, 16/12/2026). `INSTAGRAM_POST_IG_USER_MEDIA` non ha il parametro, quindi il contenitore si crea con `COMPOSIO_PROXY_EXECUTE` (usa l'account predefinito, `ikiapp-nuovo`): `toolkit_slug: instagram`, `method: POST`, `endpoint: /v21.0/me/media`, `body`: `{"media_type": "REELS", "video_url": "…/rNN.mp4", "cover_url": "…/rNN.jpg", "caption": "…", "share_to_feed": true, "is_ai_generated": true}`. Prima controlla con GET `/v21.0/me?fields=username` che l'account sia `ikiapp.it`. L'id del contenitore è in `data.data.id`. Se Instagram rifiuta l'etichetta, non pubblicare senza: fermati e dillo. Poi attendi `FINISHED` con `INSTAGRAM_GET_POST_STATUS` (servono circa 4 minuti: riprova ogni 30-40 secondi, fino a 8 minuti), poi `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH`. Prendi il permalink con `INSTAGRAM_GET_IG_MEDIA` (campi `permalink,is_ai_generated`) e verifica che `is_ai_generated` sia `true`; se è `false`, dillo a Riccardo, che la attiva a mano dall'app.
 11. **Chiusura.** Aggiungi una riga a `storico.md` (con l'Area), fai commit di `rNN.py`, `audio_in/NN.*`, `storico.md`, `metriche.md` e dell'eventuale `dm/PAROLA.md` su `main`.
+
+## Reel PT del lunedì (uno a settimana, da sponsorizzare)
+
+Ogni lunedì il reel è dedicato **al mestiere del personal trainer, non all'allenamento**: deve interessare solo chi allena per lavoro, così che chi lo guarda (e chi lo vede in sponsorizzata) sia un possibile cliente di iki. Stessa procedura e stesso stile degli altri reel, con queste regole in più:
+
+1. **Tema: il lavoro e i soldi del PT.** Un dolore che conosce solo chi fa il PT, con le sue parole (manuale del brand, §2): il bonifico da rincorrere a fine mese, il cliente che sparisce alla terza settimana, WhatsApp alle 23, le schede in PDF che si perdono, le foto di check tra meme e screenshot, le disdette, i pacchetti e i rinnovi, il tempo perso fuori dalla sala, quanti clienti riesci a seguire. Mai un tema di tecnica dell'allenamento, nemmeno «dal punto di vista del PT». Non ripetere i temi già in `storico.md` né quelli dei caroselli delle ultime 2 settimane.
+2. **Gancio che chiama il PT.** Le prime parole devono dire a chi parli: «PT,», «Personal trainer,», «Il tuo cliente…» non basta. Esempi: «PT, rincorri ancora i bonifici?», «Personal trainer: quanti messaggi ti arrivano dopo cena?». Poi la smentita con ❌ come sempre. Chi non fa il PT deve capire in 1 secondo che il reel non è per lui.
+3. **iki come soluzione concreta.** La frase su iki mostra la funzione che risolve proprio quel dolore, verificata nel codice di gestionale-pt (pagamenti con Stripe e solleciti, chat, schede in app, Da fare, questionari, calendario…). Niente numeri inventati.
+4. **CTA**: segue l'alternanza normale (parola / «invia») del passo 3. Il link della sponsorizzata lo mette Riccardo nel pulsante dell'inserzione.
+5. **Storico e metriche**: colonna Area = `PT`. Nel messaggio finale a Riccardo aggiungi il blocco «Da sponsorizzare» (sotto).
+
+### Sponsorizzata (la fa Riccardo, a mano)
+
+La pubblicazione automatica **non** crea inserzioni: il collegamento Meta Ads di Composio non ha il permesso di usare il profilo Instagram nelle inserzioni (prova del 16/12/2026: errore 10 / 1341012 sul profilo, e per i reel esistenti Meta chiede di caricarli anche su Facebook). Quindi a fine giro scrivi a Riccardo, pronto da copiare in Gestione inserzioni (Meta Ads Manager → Crea → Traffico → «Usa post esistente» → il reel di oggi):
+
+- **Pubblico «PT Italia per qualifica»**: Italia, 20-55 anni, solo Instagram (Feed, Reel, Storie), Advantage+ pubblico **spento**; Dati demografici → Lavoro → Qualifiche: «Certified Personal Trainer», «Fitness Instructor and Personal Trainer», «Fitness Trainer», «Health and Fitness Coach», «Athletic trainer». Meta stima **1.200-1.500 persone** (16/12/2026): piccolo, ma sono PT. Mai più il pubblico per interessi «fitness/pesi».
+- **Obiettivo** Traffico, ottimizzato per visualizzazioni della pagina di destinazione; pulsante «Scopri di più».
+- **Link**: `https://iki-app.com/personaltrainer?utm_source=instagram&utm_medium=paid&utm_campaign=pt-rNN` (NN = numero del reel), così le iscrizioni si contano in Supabase (`iki_provenienza.utm_campaign`).
+- **Budget e durata**: 15 € in 7 giorni (budget totale), da lunedì a lunedì. Con 1.200-1.500 persone bastano: spendere di più vuol dire far rivedere lo stesso reel alle stesse persone.
+- Inserzionista/pagante (DSA): «iki app».
+
+Le iscrizioni arrivate da ogni sponsorizzata si contano in Supabase (progetto «Gestionale Personal trainer»), filtrando `raw_user_meta_data->'iki_provenienza'->>'utm_campaign' = 'pt-rNN'` e i soli PT (`display_name like 'PT ·%'`). L'attività programmata non ha accesso a Supabase: il conteggio si fa in una chat del progetto.
 
 ## Didascalia
 
