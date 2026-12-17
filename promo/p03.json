@@ -1,0 +1,74 @@
+{
+ "title": "Promo iki 03 Agenda e avvisi",
+ "intro": "wordmark",
+ "mirror": false,
+ "seed": 37,
+ "hook": {
+  "strike": true,
+  "lines": [
+   ["Orari", "su WhatsApp."],
+   ["Clienti", "che spariscono."],
+   ["Rinnovi", "dimenticati."]
+  ],
+  "end": ["Da oggi ci pensa", "iki."]
+ },
+ "crops": {
+  "ag_giorno": ["agenda", 20, 1096, 808, 1344],
+  "ag_richiesta": ["agenda", 34, 466, 798, 850],
+  "av_fermo": ["avvisi", 0, 338, 818, 572],
+  "pk_pacchetto": ["pacchetti", 38, 886, 794, 1204]
+ },
+ "scenes": [
+  {
+   "screen": "agenda",
+   "eb": "Agenda",
+   "t1": "I clienti",
+   "t2": "prenotano da soli.",
+   "sub": "Apri i tuoi orari: il cliente sceglie l'ora dall'app e tu la trovi già in agenda.",
+   "cards": [
+    {"type": "img", "src": "ag_giorno", "w": 600},
+    {"type": "txt", "ic": "bell", "ck": "Prenotazione", "cv": "Già confermata", "cs": "e ti arriva una notifica", "w": 520},
+    {"type": "chips", "ck": "Decidi tu", "chips": ["Orari", "Preavviso", "Disdetta"], "w": 480}
+   ]
+  },
+  {
+   "screen": "agenda",
+   "tap": [239, 747],
+   "eb": "Spostamenti",
+   "t1": "Chiede di spostare?",
+   "t2": "Un tocco.",
+   "sub": "Il cliente propone un altro orario: tu lo sposti, o gli scrivi in chat.",
+   "cards": [
+    {"type": "img", "src": "ag_richiesta", "w": 600},
+    {"type": "txt", "ic": "clock", "ck": "Promemoria al cliente", "cv": "2 ore prima", "cs": "e anche 2 giorni e 1 giorno prima", "w": 560},
+    {"type": "chips", "ck": "Li vedi anche in", "chips": ["Google Calendar", "Calendario iPhone"], "w": 560}
+   ]
+  },
+  {
+   "screen": "avvisi",
+   "eb": "Avvisi sui clienti",
+   "t1": "Un cliente sparisce?",
+   "t2": "iki te lo dice.",
+   "sub": "Guarda quanto si allena di solito e ti avvisa quando il vuoto è troppo lungo per lui.",
+   "cards": [
+    {"type": "img", "src": "av_fermo", "w": 620},
+    {"type": "txt", "ic": "users", "ck": "Per ogni cliente", "cv": "Il suo ritmo", "cs": "non un numero uguale per tutti", "w": 540},
+    {"type": "txt", "ic": "chat", "ck": "E tu", "cv": "Gli scrivi subito", "cs": "prima che smetta", "w": 520}
+   ]
+  },
+  {
+   "screen": "pacchetti",
+   "eb": "Pacchetti",
+   "t1": "Il rinnovo",
+   "t2": "non ti sfugge più.",
+   "sub": "Segni quanto dura il pacchetto: iki ti avvisa una settimana prima che finisca.",
+   "cards": [
+    {"type": "img", "src": "pk_pacchetto", "w": 600},
+    {"type": "txt", "ic": "bell", "ck": "Pacchetto in scadenza", "cv": "7 giorni prima", "cs": "e il giorno stesso", "w": 560},
+    {"type": "txt", "ic": "check", "ck": "Rinnova?", "cv": "Tocca «Estendi»", "cs": "dalla pagina del cliente", "w": 540}
+   ]
+  }
+ ],
+ "caption": "Orari su WhatsApp, clienti che spariscono, rinnovi dimenticati. ❌\n\nCon iki apri i tuoi orari e i clienti prenotano da soli: l'appuntamento è già in agenda. Se uno chiede di spostare, rispondi con un tocco. iki guarda quanto si allena di solito ogni cliente e ti avvisa quando il vuoto è troppo lungo per lui. E una settimana prima che finisca un pacchetto te lo dice, così del rinnovo ne parlate per tempo.\n\nConcentrati su ciò che conta.\n\n👉 Prova gratuita su iki-app.com/personaltrainer (link in bio)\n\niki · L'app del personal trainer\n\n#personaltrainer #personaltraineritalia #coaching #clienti #ikiapp",
+ "omini": {"clX": 120}
+}
