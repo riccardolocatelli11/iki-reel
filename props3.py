@@ -138,7 +138,7 @@ def body_photo(ctx, cx, cy, iw, light=1.0, side=False, label=''):
     col(ctx, (lerp(.25, .93, light), lerp(.25, .9, light), lerp(.3, .82, light))); ctx.paint()
     U_ = iw * .2; g = cy + iw * .42
     face = dict(eyes='open', mouth='flat', brows='neutral', look=(1 if side else 0, 0))
-    draw_fig(ctx, 'client', P(t=0, la1=-25, la2=-15, ra1=25, ra2=15), face, cx, g, U_, 0, fx=.8 if side else 0, seed=3, shadow=False)
+    draw_fig(ctx, 'client', P(t=0, la1=-25, la2=-15, ra1=25, ra2=15), face, cx, g, U_, 0, fx=.8 if side else 0, seed=3)
     if light < .6:
         ctx.rectangle(cx - iw, cy - iw, iw * 2, iw * 2); col(ctx, INK, .35 * (1 - light)); ctx.fill()
 

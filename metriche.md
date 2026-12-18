@@ -15,3 +15,4 @@ Una riga per reel, misurata con `INSTAGRAM_GET_IG_MEDIA_INSIGHTS` almeno 7 giorn
 | 37 | 04/12/2026 | Allenamento | — (invia) | 298 | 231 | 63.4 | 7.4 | 0 | 1 | 0 | 0.0 |
 | 38 | 07/12/2026 | Mestiere | RECORD | 1491 | 1320 | 32.0 | 11.3 | 0 | 1 | 0 | 0.0 |
 | 39 | 09/12/2026 | Allenamento | — (invia) | 1413 | 1234 | 33.8 | 10.5 | 2 | 4 | 0 | 1.6 |
+| 40 | 11/12/2026 | Mestiere | RINNOVO | 866 | 783 | 32.6 | 12.0 | 1 | 0 | 0 | 1.3 |
