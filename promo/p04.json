@@ -1,0 +1,197 @@
+{
+ "title": "Promo iki 04 Clienti da seguire",
+ "intro": "symbol",
+ "mirror": true,
+ "seed": 49,
+ "hook": {
+  "strike": true,
+  "lines": [
+   [
+    "Clienti",
+    "persi di vista."
+   ],
+   [
+    "Schede",
+    "all'ultimo."
+   ],
+   [
+    "Check",
+    "da rincorrere."
+   ]
+  ],
+  "end": [
+   "Da oggi li segue",
+   "iki."
+  ]
+ },
+ "crops": {
+  "cl_luca": [
+   "clienti",
+   20,
+   860,
+   800,
+   1000
+  ],
+  "cl_giulia": [
+   "clienti",
+   20,
+   1040,
+   800,
+   1185
+  ],
+  "sc_testa": [
+   "schede",
+   20,
+   215,
+   800,
+   430
+  ],
+  "mi_peso": [
+   "cliente-misure",
+   20,
+   385,
+   420,
+   535
+  ],
+  "al_serie": [
+   "cliente-allena",
+   30,
+   965,
+   800,
+   1075
+  ]
+ },
+ "scenes": [
+  {
+   "screen": "clienti",
+   "eb": "Clienti",
+   "t1": "Chi seguire oggi?",
+   "t2": "Già in cima.",
+   "sub": "In testa alla lista trovi i clienti su cui agire, con il motivo scritto sotto il nome.",
+   "cards": [
+    {
+     "type": "img",
+     "src": "cl_luca",
+     "w": 600
+    },
+    {
+     "type": "img",
+     "src": "cl_giulia",
+     "w": 600
+    },
+    {
+     "type": "chips",
+     "ck": "Ti segnala",
+     "chips": [
+      "Rate scadute",
+      "Clienti fermi",
+      "Schede in scadenza"
+     ],
+     "w": 560
+    }
+   ]
+  },
+  {
+   "screen": "schede",
+   "tap": [
+    390,
+    397
+   ],
+   "eb": "Schede in anticipo",
+   "t1": "La prossima scheda",
+   "t2": "pronta prima.",
+   "sub": "Preparala quando hai tempo e scegli da che giorno parte: il cliente intanto finisce quella vecchia.",
+   "cards": [
+    {
+     "type": "img",
+     "src": "sc_testa",
+     "w": 600
+    },
+    {
+     "type": "txt",
+     "ic": "clock",
+     "ck": "La scheda nuova",
+     "cv": "Parte da sola",
+     "cs": "il giorno che hai scelto",
+     "w": 540
+    },
+    {
+     "type": "txt",
+     "ic": "bell",
+     "ck": "Scheda in scadenza",
+     "cv": "7 giorni prima",
+     "cs": "te lo dice la lista clienti",
+     "w": 540
+    }
+   ]
+  },
+  {
+   "screen": "cliente-misure",
+   "eb": "Check",
+   "t1": "Le foto del check",
+   "t2": "arrivano da sole.",
+   "sub": "Scegli ogni quante settimane: quel giorno il cliente riceve l'avviso, e se salta lo sai tu.",
+   "cards": [
+    {
+     "type": "img",
+     "src": "mi_peso",
+     "w": 360
+    },
+    {
+     "type": "txt",
+     "ic": "cam",
+     "ck": "Promemoria del check",
+     "cv": "Ogni 2 settimane",
+     "cs": "lo scegli per ogni cliente",
+     "w": 560
+    },
+    {
+     "type": "txt",
+     "ic": "bell",
+     "ck": "Niente foto?",
+     "cv": "Avvisa te",
+     "cs": "dopo 2 giorni",
+     "w": 500
+    }
+   ]
+  },
+  {
+   "screen": "cliente-allena",
+   "tap": [
+    339,
+    513
+   ],
+   "eb": "Storico carichi",
+   "t1": "Cambi scheda?",
+   "t2": "I kg restano.",
+   "sub": "Dentro l'esercizio il cliente ritrova l'ultima volta e lo storico, anche delle schede passate.",
+   "cards": [
+    {
+     "type": "img",
+     "src": "al_serie",
+     "w": 600
+    },
+    {
+     "type": "txt",
+     "ic": "trend",
+     "ck": "Storico",
+     "cv": "Ultime 20 volte",
+     "cs": "anche nelle schede passate",
+     "w": 540
+    },
+    {
+     "type": "txt",
+     "ic": "check",
+     "ck": "Ultima volta",
+     "cv": "I kg di prima",
+     "cs": "sopra le serie da fare",
+     "w": 520
+    }
+   ]
+  }
+ ],
+ "caption": "Clienti persi di vista, schede all'ultimo, check da rincorrere. ❌\n\nCon iki in cima alla lista clienti trovi chi va seguito: rate scadute, chi è fermo, schede che stanno per finire. La scheda nuova la prepari in anticipo e parte da sola il giorno che scegli. Il promemoria del check ricorda le foto al cliente e, se salta, avvisa te. E quando cambia scheda, il cliente ritrova i carichi delle schede passate.\n\nConcentrati su ciò che conta.\n\n👉 Prova gratuita su iki-app.com/personaltrainer (link in bio)\n\niki · L'app del personal trainer\n\n#personaltrainer #personaltraineritalia #coaching #clienti #ikiapp",
+ "omini": {
+  "clX": 330
+ }
+}
