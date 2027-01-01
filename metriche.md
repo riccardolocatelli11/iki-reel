@@ -21,3 +21,4 @@ Una riga per reel, misurata con `INSTAGRAM_GET_IG_MEDIA_INSIGHTS` almeno 7 giorn
 | 43 | 18/12/2026 | Mestiere | — (invia) | 205 | 165 | 61.2 | 5.8 | 0 | 0 | 0 | 0.0 |
 | 44 | 21/12/2026 | PT | INCASSI | 1303 | 1141 | 36.6 | 10.7 | 1 | 5 | 2 | 0.9 |
 | 45 | 23/12/2026 | Allenamento | — (invia) | 1467 | 1328 | 39.8 | 9.8 | 1 | 1 | 0 | 0.8 |
+| 46 | 25/12/2026 | Mestiere | LEZIONE | 224 | 203 | 67.8 | 4.7 | 0 | 0 | 0 | 0.0 |
